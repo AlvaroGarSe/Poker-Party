@@ -8,4 +8,4 @@
 position = Vector2(160, 129)
 texture = ExtResource("1_fi1yh")
 
-[node name="PokerManager" type="PokerManager" parent="."]
+[node name="GameController" type="GameController" parent="."]

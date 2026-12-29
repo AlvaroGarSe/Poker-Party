@@ -1,13 +1,13 @@
 // Alvaro Garcia Serrano
-#ifndef PPK_POKER_CARD
-#define PPK_POKER_CARD
+#ifndef PKP_POKER_CARD
+#define PKP_POKER_CARD
 
-#include "../PPK_resource.h"
+#include <pkp_resource.h>
 
 using namespace godot;
 
-class PokerCard {
-
+class PKP_PokerCard : public PKPResouce {
+    GDCLASS(PKP_PokerCard, PKPResouce);
 public:
     enum class Suit : int {
         SPADE,
@@ -15,7 +15,7 @@ public:
         HEART,
         DIAMOND,
         COUNT
-    };
+    };  
 
     enum class Rank : int {
         TWO = 2,
@@ -31,20 +31,23 @@ public:
         QUEEN,
         KING,
         ACE,
-		COUNT
-	};
+        COUNT
+    };
 
 
     Suit suit;
     Rank rank;
 
-    uint64_t id;
-    
-    StringName name;
+    uint64_t modify_flags;
 
-    PokerCard(Rank rank, Suit suit);
-	PokerCard() {}
+    PKP_PokerCard(Rank rank, Suit suit);
+    PKP_PokerCard() {}
+
+protected:
+    static void _bind_methods() {
+
+    }
 
 };
 
-#endif // !PPK_POKER_CARD
+#endif // !PKP_POKER_CARD

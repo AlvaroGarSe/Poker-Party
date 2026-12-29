@@ -1,7 +1,8 @@
 #include "register_types.h"
 
-#include "systems/card.h"
-#include "systems/poker_manager.h"
+#include "systems/pkp_game_controller.h"
+#include "resources/pkp_resource.h"
+#include "resources/pkp_poker_card.h"
 
 #include <gdextension_interface.h>
 #include <godot_cpp/core/defs.hpp>
@@ -15,7 +16,12 @@ void initialize_pokerparty_module(ModuleInitializationLevel p_level) {
 	}
 
 	//GDREGISTER_CLASS(Card);
-	GDREGISTER_CLASS(PokerManager);
+	GDREGISTER_CLASS(GameController);
+	GDREGISTER_CLASS(PKPResouce);
+	GDREGISTER_CLASS(PKPInstanceResource);
+	GDREGISTER_CLASS(PokerCard);
+	GDREGISTER_CLASS(GameState);
+	GDREGISTER_CLASS(PlayerState);
 }
 
 void uninitialize_pokerparty_module(ModuleInitializationLevel p_level) {

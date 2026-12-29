@@ -1,0 +1,221 @@
+{
+  "main": {
+    "id": "4d2690cbce6aec2b",
+    "type": "split",
+    "children": [
+      {
+        "id": "a9eaca372ceddaa9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "04864c8934ac997a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "IDEAS y APUNTES.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "IDEAS y APUNTES"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "210a99182612112f",
+    "type": "split",
+    "children": [
+      {
+        "id": "d853115982127717",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "af279bab8c9bc097",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "69366ff3f24a3992",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "3cafbc737c80c5fe",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "f8f8d22d24d4a22b",
+    "type": "split",
+    "children": [
+      {
+        "id": "da46d0f1516ba028",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a7ad7d6accb97023",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Bienvenido.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes"
+            }
+          },
+          {
+            "id": "3b657b08cf9c7ef8",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Bienvenido.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes"
+            }
+          },
+          {
+            "id": "44bc097b6e9a8af4",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "11526ac48b76ccee",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "c12cf632ba35b4f3",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Bienvenido.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false
+    }
+  },
+  "active": "04864c8934ac997a",
+  "lastOpenFiles": [
+    "Arquitectura Proyecto.md",
+    "IDEAS y APUNTES.md",
+    "Decisiones de diseño.md",
+    "file:C:/Users/algar/Documents/TecnologiasAvanzadas/group-practice/02-loyalty-extensions/README.md",
+    "file:C:/Users/algar/Downloads/claude_ta/requirements.md",
+    "file:C:/Users/algar/Downloads/claude_ta/memo.md",
+    "file:C:/Users/algar/Downloads/claude_ta/design.md",
+    "file:C:/Users/algar/Downloads/claude_ta/decisions.md",
+    "file:C:/Users/algar/Documents/TecnologiasAvanzadas/group-practice/01-loyalty-core/04-decisions.md",
+    "file:C:/Users/algar/Documents/TecnologiasAvanzadas/group-practice/README.md",
+    "file:C:/Users/algar/Documents/TecnologiasAvanzadas/group-practice/01-loyalty-core/01-requirements.md",
+    "file:C:/Users/algar/Downloads/Design example-20261118/checkpoints/05-decisions.md",
+    "file:C:/Users/algar/Documents/TecnologiasAvanzadas/group-practice/01-loyalty-core/03-endpoints.md",
+    "file:C:/Users/algar/Documents/TecnologiasAvanzadas/group-practice/01-loyalty-core/README.md",
+    "file:C:/Users/algar/Downloads/design.md",
+    "file:C:/Users/algar/Documents/TecnologiasAvanzadas/group-practice/01-loyalty-core/02-nouns.md",
+    "file:C:/Users/algar/AppData/Local/Temp/ae54752a-8db3-4a9f-a3cc-719a1c52d8e7_01-loyalty-core-solution.zip.8e7/solution/02-nouns.md",
+    "file:C:/Users/algar/AppData/Local/Temp/37efee4c-ab5d-4344-84a6-49e82f35dedc_01-loyalty-core-solution.zip.edc/solution/01-requirements.md",
+    "file:C:/Users/algar/AppData/Local/Temp/7bd05cd6-f5e8-440d-b680-6254f25e23dd_01-loyalty-core-solution.zip.3dd/solution/03-endpoints.md",
+    "file:C:/Users/algar/AppData/Local/Temp/f55579b0-6efe-4988-8c0b-c10297a39bcf_01-loyalty-core-solution.zip.bcf/solution/04-decisions.md",
+    "file:C:/Users/algar/Downloads/Design example-20261118/checkpoints/00-requirements.md",
+    "file:C:/Users/algar/Downloads/Design example-20261118/checkpoints/01-nouns.md",
+    "file:C:/Users/algar/Downloads/Design example-20261118/checkpoints/03-endpoints.md",
+    "file:C:/Users/algar/Downloads/Design example-20261118/checkpoints/02-actions.md",
+    "file:C:/Users/algar/AppData/Local/Temp/f6d21482-6b4a-4a87-99ea-3db856dcff94_01-loyalty-core-solution.zip.f94/solution/02-nouns.md",
+    "file:C:/Users/algar/AppData/Local/Temp/a5f4f8ee-8607-4990-9cb4-6258f72c9aea_01-loyalty-core-solution.zip.aea/solution/03-endpoints.md",
+    "Files"
+  ]
+}
